@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hi Bassant ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #fdf6f0;
+      --card-bg: #fffdf9;
+      --accent-red: #c62828;
+      --accent-rose: #e57373;
+      --text-dark: #2f2421;
+      --text-muted: #6d5c56;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #fffaf6 0%, var(--bg-cream) 65%, #f5e6dc 100%);
+      color: var(--text-dark);
+      font-family: "Cairo", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      position: relative;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid rgba(198, 40, 40, 0.14);
+      border-radius: 26px;
+      padding: 28px 22px;
+      box-shadow: 0 20px 50px rgba(80, 35, 25, 0.12);
+      text-align: center;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-family: "Aref Ruqaa", serif;
+      font-size: 2rem;
+      color: var(--accent-red);
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .lock-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    input[type="password"] {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: 1.5px solid #e2cfc7;
+      font-size: 1rem;
+      font-family: "Cairo", sans-serif;
+      text-align: center;
+      outline: none;
+      background: #fff;
+    }
+
+    input[type="password"]:focus {
+      border-color: var(--accent-red);
+    }
+
+    button {
+      border: none;
+      border-radius: 14px;
+      padding: 12px 18px;
+      font-size: 1rem;
+      font-weight: 700;
+      font-family: "Cairo", sans-serif;
+      cursor: pointer;
+      background: var(--accent-red);
+      color: #fff;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .error-msg {
+      color: var(--accent-red);
+      font-size: 0.9rem;
+      min-height: 22px;
+      margin-top: 6px;
+    }
+
+    .bouquet-wrap {
+      margin: 14px auto 20px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #f9efe9;
+      box-shadow: 0 10
